@@ -1,0 +1,574 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STELLAR PULSE - Cosmic Electronic Music Events | Switzerland</title>
+<meta name="description" content="Experience the universe through sound. STELLAR PULSE curates progressive psy-trance, hitech and hard-techno events across Switzerland. Join our cosmic journey.">
+<meta name="keywords" content="psy-trance, techno, electronic music, Switzerland, events, progressive, hitech, hard-techno">
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#00d4ff',secondary:'#ff0080'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<style>
+:where([class^="ri-"])::before { content: "\f3c2"; }
+body {
+background: #000;
+overflow-x: hidden;
+}
+.stellar-bg {
+background: radial-gradient(ellipse at center, #1a1a2e 0%, #16213e 25%, #0f0f23 50%, #000 100%);
+position: relative;
+}
+.cosmic-overlay {
+background:
+radial-gradient(circle at 20% 30%, rgba(0, 212, 255, 0.1) 0%, transparent 50%),
+radial-gradient(circle at 80% 70%, rgba(255, 0, 128, 0.1) 0%, transparent 50%),
+radial-gradient(circle at 40% 80%, rgba(251, 191, 114, 0.05) 0%, transparent 50%);
+}
+.stars {
+position: absolute;
+width: 100%;
+height: 100%;
+background-image:
+radial-gradient(2px 2px at 20px 30px, #fff, transparent),
+radial-gradient(2px 2px at 40px 70px, #fff, transparent),
+radial-gradient(1px 1px at 90px 40px, #fff, transparent),
+radial-gradient(1px 1px at 130px 80px, #fff, transparent),
+radial-gradient(2px 2px at 160px 30px, #fff, transparent);
+background-repeat: repeat;
+background-size: 200px 100px;
+animation: twinkle 3s ease-in-out infinite alternate;
+}
+@keyframes twinkle {
+0% { opacity: 0.3; }
+100% { opacity: 0.8; }
+}
+.pulse-wave {
+position: absolute;
+width: 100%;
+height: 4px;
+background: linear-gradient(90deg,
+transparent 0%,
+#00d4ff 20%,
+#ff0080 50%,
+#ffbf72 80%,
+transparent 100%);
+animation: pulse-flow 4s ease-in-out infinite;
+}
+@keyframes pulse-flow {
+0%, 100% { transform: translateX(-100%); opacity: 0; }
+50% { transform: translateX(0%); opacity: 1; }
+}
+.stellar-logo {
+font-family: 'Orbitron', monospace;
+font-weight: 900;
+font-size: clamp(3rem, 8vw, 6rem);
+background: linear-gradient(135deg, #00d4ff 0%, #fff 50%, #ff0080 100%);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+background-clip: text;
+text-shadow: 0 0 30px rgba(0, 212, 255, 0.5);
+letter-spacing: 0.1em;
+}
+.glow-button {
+background: linear-gradient(135deg, #ff0080, #00d4ff);
+box-shadow: 0 0 30px rgba(255, 0, 128, 0.4);
+transition: all 0.3s ease;
+}
+.glow-button:hover {
+box-shadow: 0 0 40px rgba(255, 0, 128, 0.6);
+transform: translateY(-2px);
+}
+.floating-element {
+animation: float 6s ease-in-out infinite;
+}
+@keyframes float {
+0%, 100% { transform: translateY(0px) rotate(0deg); }
+50% { transform: translateY(-20px) rotate(5deg); }
+}
+.tech-border {
+border: 1px solid rgba(0, 212, 255, 0.3);
+background: rgba(0, 0, 0, 0.4);
+backdrop-filter: blur(10px);
+}
+.constellation {
+position: absolute;
+width: 2px;
+height: 2px;
+background: #fff;
+border-radius: 50%;
+box-shadow: 0 0 6px #fff;
+}
+.artist-card {
+background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(255, 0, 128, 0.1));
+border: 1px solid rgba(255, 255, 255, 0.1);
+backdrop-filter: blur(10px);
+transition: all 0.3s ease;
+}
+.artist-card:hover {
+border-color: rgba(0, 212, 255, 0.5);
+transform: translateY(-5px);
+}
+.nebula-glow {
+background: radial-gradient(circle, rgba(0, 212, 255, 0.2) 0%, transparent 70%);
+filter: blur(40px);
+}
+.section-divider {
+height: 1px;
+background: linear-gradient(90deg, transparent, rgba(0, 212, 255, 0.5), transparent);
+}
+</style>
+</head>
+<body class="stellar-bg text-white">
+<header class="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-md border-b border-gray-800">
+<div class="container mx-auto px-6">
+<div class="flex items-center justify-between h-20">
+<div class="flex items-center gap-2">
+<img src="https://static.readdy.ai/image/47abc1898608654e6e4b7e6b16d7ede4/671a0fdf3fb8622170d2ed486fdfeffc.png" alt="Stellar Pulse Logo" class="h-12 w-auto">
+<!-- <span class="text-xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">STELLAR PULSE</span> -->
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a href="#home" class="text-gray-300 hover:text-primary transition-colors"; style="font-weight: 500; font-size: 22px;" >Home</a>
+<a href="#about" class="text-gray-300 hover:text-primary transition-colors"; style="font-weight: 500; font-size: 22px;" >About</a>
+<a href="#services" class="text-gray-300 hover:text-primary transition-colors"; style="font-weight: 500; font-size: 22px;" >Services</a>
+<a href="#contact" class="text-gray-300 hover:text-primary transition-colors"; style="font-weight: 500; font-size: 22px;" >Contact</a>
+</nav>
+<button class="md:hidden w-10 h-10 flex items-center justify-center">
+<i class="ri-menu-line text-2xl text-gray-300"></i>
+</button>
+</div>
+</div>
+</header>
+<div class="cosmic-overlay pt-20">
+<div class="stars"></div>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+<div class="pulse-wave top-1/3"></div>
+<div class="pulse-wave top-2/3" style="animation-delay: 2s;"></div>
+<!-- Floating Elements -->
+<div class="absolute top-20 left-20 w-16 h-16 rounded-full border border-primary/30 floating-element"></div>
+<div class="absolute top-40 right-32 w-8 h-8 rounded-full bg-secondary/20 floating-element" style="animation-delay: 1s;"></div>
+<div class="absolute bottom-32 left-1/4 w-12 h-12 rounded-full border border-secondary/30 floating-element" style="animation-delay: 3s;"></div>
+<!-- Nebula Effects -->
+<div class="absolute top-0 left-1/4 w-96 h-96 nebula-glow"></div>
+<div class="absolute bottom-0 right-1/4 w-80 h-80 nebula-glow" style="background: radial-gradient(circle, rgba(255, 0, 128, 0.15) 0%, transparent 70%);"></div>
+<div class="container mx-auto px-6 text-center relative z-10">
+<div class="mb-8">
+<h1 class="stellar-logo mb-4">STELLAR PULSE</h1>
+<div class="w-32 h-1 bg-gradient-to-r from-primary to-secondary mx-auto mb-6"></div>
+<p class="text-xl md:text-2xl font-light text-gray-300 max-w-3xl mx-auto leading-relaxed">
+Experience the universe through sound. Progressive psy-trance, hitech and hard-techno events across Switzerland.
+</p>
+</div>
+<div class="mb-12">
+<h2 class="text-3xl md:text-4xl font-bold mb-4 bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+COSMIC FREQUENCIES 2025
+</h2>
+<p class="text-lg text-gray-400 mb-2">March 15, 2025 • 22:00 - 06:00</p>
+<p class="text-lg text-gray-400 mb-8">Warehouse X • Zurich, Switzerland</p>
+<button class="glow-button text-white font-semibold px-12 py-4 !rounded-button text-lg whitespace-nowrap">
+<i class="ri-ticket-line mr-2"></i>
+BUY TICKETS NOW
+</button>
+</div>
+<div class="flex justify-center space-x-8 text-sm text-gray-400">
+<div class="flex items-center">
+<div class="w-2 h-2 bg-primary rounded-full mr-2"></div>
+Progressive Psy-Trance
+</div>
+<div class="flex items-center">
+<div class="w-2 h-2 bg-secondary rounded-full mr-2"></div>
+Hitech
+</div>
+<div class="flex items-center">
+<div class="w-2 h-2 bg-yellow-400 rounded-full mr-2"></div>
+Hard-Techno
+</div>
+</div>
+</div>
+</section>
+<!-- Lineup Section -->
+<section class="py-20 relative">
+<div class="section-divider mb-16"></div>
+<div class="container mx-auto px-6">
+<h2 class="text-4xl font-bold text-center mb-16 bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+STELLAR LINEUP
+</h2>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+<div class="artist-card p-6 rounded-lg">
+<div class="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center mb-4">
+<i class="ri-music-2-line text-xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-2">Astral Phoenix</h3>
+<p class="text-gray-400 text-sm mb-3">Progressive Psy-Trance</p>
+<p class="text-gray-300 text-sm">Journey through cosmic soundscapes with ethereal melodies and driving basslines.</p>
+</div>
+<div class="artist-card p-6 rounded-lg">
+<div class="w-12 h-12 bg-gradient-to-br from-secondary to-yellow-400 rounded-full flex items-center justify-center mb-4">
+<i class="ri-pulse-line text-xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-2">Quantum Drift</h3>
+<p class="text-gray-400 text-sm mb-3">Hitech</p>
+<p class="text-gray-300 text-sm">High-energy frequencies that bend reality and push the boundaries of sound.</p>
+</div>
+<div class="artist-card p-6 rounded-lg">
+<div class="w-12 h-12 bg-gradient-to-br from-yellow-400 to-primary rounded-full flex items-center justify-center mb-4">
+<i class="ri-sound-module-line text-xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-2">Void Crusher</h3>
+<p class="text-gray-400 text-sm mb-3">Hard-Techno</p>
+<p class="text-gray-300 text-sm">Relentless beats that shatter dimensions and ignite the dance floor.</p>
+</div>
+<div class="artist-card p-6 rounded-lg">
+<div class="w-12 h-12 bg-gradient-to-br from-primary to-purple-400 rounded-full flex items-center justify-center mb-4">
+<i class="ri-equalizer-line text-xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-2">Nebula Syndicate</h3>
+<p class="text-gray-400 text-sm mb-3">Progressive Psy-Trance</p>
+<p class="text-gray-300 text-sm">Collective consciousness through hypnotic rhythms and stellar harmonies.</p>
+</div>
+<div class="artist-card p-6 rounded-lg">
+<div class="w-12 h-12 bg-gradient-to-br from-secondary to-red-400 rounded-full flex items-center justify-center mb-4">
+<i class="ri-waveform-line text-xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-2">Solar Storm</h3>
+<p class="text-gray-400 text-sm mb-3">Hitech</p>
+<p class="text-gray-300 text-sm">Explosive energy bursts that create sonic storms across the galaxy.</p>
+</div>
+<div class="artist-card p-6 rounded-lg">
+<div class="w-12 h-12 bg-gradient-to-br from-yellow-400 to-secondary rounded-full flex items-center justify-center mb-4">
+<i class="ri-rhythm-line text-xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-2">Dark Matter</h3>
+<p class="text-gray-400 text-sm mb-3">Hard-Techno</p>
+<p class="text-gray-300 text-sm">Industrial soundscapes from the depths of space's darkest corners.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Venue Section -->
+<section class="py-20 relative">
+<div class="section-divider mb-16"></div>
+<div class="container mx-auto px-6">
+<div class="grid lg:grid-cols-2 gap-16 items-center max-w-6xl mx-auto">
+<div>
+<h2 class="text-4xl font-bold mb-8 bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+COSMIC VENUE
+</h2>
+<div class="space-y-6">
+<div class="flex items-start space-x-4">
+<div class="w-8 h-8 bg-primary/20 rounded-full flex items-center justify-center mt-1">
+<i class="ri-map-pin-line text-primary text-sm"></i>
+</div>
+<div>
+<h3 class="text-xl font-semibold mb-2">Warehouse X</h3>
+<p class="text-gray-400">Industriestrasse 42, 8005 Zurich, Switzerland</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="w-8 h-8 bg-secondary/20 rounded-full flex items-center justify-center mt-1">
+<i class="ri-time-line text-secondary text-sm"></i>
+</div>
+<div>
+<h3 class="text-xl font-semibold mb-2">Event Duration</h3>
+<p class="text-gray-400">March 15, 2025 • 22:00 - 06:00 (8 hours)</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="w-8 h-8 bg-yellow-400/20 rounded-full flex items-center justify-center mt-1">
+<i class="ri-sound-module-line text-yellow-400 text-sm"></i>
+</div>
+<div>
+<h3 class="text-xl font-semibold mb-2">Sound System</h3>
+<p class="text-gray-400">State-of-the-art Funktion-One sound system with immersive 360° audio experience</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="w-8 h-8 bg-primary/20 rounded-full flex items-center justify-center mt-1">
+<i class="ri-user-line text-primary text-sm"></i>
+</div>
+<div>
+<h3 class="text-xl font-semibold mb-2">Capacity</h3>
+<p class="text-gray-400">Limited to 800 cosmic travelers for an intimate experience</p>
+</div>
+</div>
+</div>
+</div>
+<div class="tech-border rounded-lg p-8">
+<h3 class="text-2xl font-semibold mb-6 text-center">Ticket Information</h3>
+<div class="space-y-4">
+<div class="flex justify-between items-center py-3 border-b border-gray-700">
+<span class="text-gray-300">Early Bird</span>
+<span class="text-xl font-semibold text-primary">CHF 45</span>
+</div>
+<div class="flex justify-between items-center py-3 border-b border-gray-700">
+<span class="text-gray-300">Regular</span>
+<span class="text-xl font-semibold text-secondary">CHF 65</span>
+</div>
+<div class="flex justify-between items-center py-3 border-b border-gray-700">
+<span class="text-gray-300">At Door</span>
+<span class="text-xl font-semibold text-yellow-400">CHF 85</span>
+</div>
+</div>
+<button class="w-full glow-button text-white font-semibold py-4 mt-6 !rounded-button whitespace-nowrap">
+<i class="ri-ticket-2-line mr-2"></i>
+SECURE YOUR SPOT
+</button>
+<p class="text-xs text-gray-500 text-center mt-4">
+Ages 18+ • Valid ID required • No refunds
+</p>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-20 relative">
+<div class="section-divider mb-16"></div>
+<div class="container mx-auto px-6 text-center max-w-4xl">
+<h2 class="text-4xl font-bold mb-8 bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+ABOUT STELLAR PULSE
+</h2>
+<p class="text-lg text-gray-300 leading-relaxed mb-8">
+We are a non-profit collective dedicated to curating transcendent electronic music experiences across Switzerland.
+Our mission is to create cosmic journeys through progressive psy-trance, hitech, and hard-techno,
+connecting souls through the universal language of rhythm and frequency.
+</p>
+<p class="text-gray-400 mb-12">
+Since 2019, we've been pushing the boundaries of electronic music culture,
+fostering a community of cosmic travelers who seek deeper connections through sound.
+</p>
+<div class="grid md:grid-cols-3 gap-8 mb-16">
+<div class="text-center">
+<div class="w-16 h-16 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="ri-heart-pulse-line text-2xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-2">Community</h3>
+<p class="text-gray-400 text-sm">Building connections through shared cosmic experiences</p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 bg-gradient-to-br from-secondary to-yellow-400 rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="ri-earth-line text-2xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-2">Sustainability</h3>
+<p class="text-gray-400 text-sm">Eco-conscious events that respect our planet</p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 bg-gradient-to-br from-yellow-400 to-primary rounded-full flex items-center justify-center mx-auto mb-4">
+<i class="ri-music-2-line text-2xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-2">Innovation</h3>
+<p class="text-gray-400 text-sm">Pushing boundaries in electronic music culture</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact & Social -->
+<section class="py-20 relative">
+<div class="section-divider mb-16"></div>
+<div class="container mx-auto px-6">
+<div class="grid md:grid-cols-2 gap-16 max-w-4xl mx-auto">
+<div>
+<h2 class="text-3xl font-bold mb-8 bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+CONNECT WITH US
+</h2>
+<div class="space-y-6">
+<div class="flex items-center space-x-4">
+<div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center">
+<i class="ri-mail-line text-primary"></i>
+</div>
+<span class="text-gray-300">info@stellarpulse.ch</span>
+</div>
+<div class="flex items-center space-x-4">
+<div class="w-10 h-10 bg-secondary/20 rounded-full flex items-center justify-center">
+<i class="ri-instagram-line text-secondary"></i>
+</div>
+<span class="text-gray-300">@stellarpulse_ch</span>
+</div>
+<div class="flex items-center space-x-4">
+<div class="w-10 h-10 bg-yellow-400/20 rounded-full flex items-center justify-center">
+<i class="ri-telegram-line text-yellow-400"></i>
+</div>
+<span class="text-gray-300">t.me/stellarpulse</span>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-2xl font-semibold mb-6">Stay Updated</h3>
+<p class="text-gray-400 mb-6">
+Subscribe to our cosmic newsletter for exclusive updates on upcoming events and artist announcements.
+</p>
+<div class="flex gap-3">
+<input
+type="email"
+placeholder="Enter your email"
+class="flex-1 bg-black/40 border border-gray-600 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:border-primary focus:outline-none"
+>
+<button class="bg-gradient-to-r from-primary to-secondary px-6 py-3 !rounded-button font-semibold whitespace-nowrap">
+Subscribe
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="py-12 border-t border-gray-800">
+<div class="container mx-auto px-6">
+<div class="flex flex-col md:flex-row justify-between items-center">
+<div class="mb-6 md:mb-0 flex items-center gap-4">
+<img src="https://static.readdy.ai/image/47abc1898608654e6e4b7e6b16d7ede4/671a0fdf3fb8622170d2ed486fdfeffc.png" alt="Stellar Pulse Logo" class="h-12 w-auto">
+<div>
+<!-- <h3 class="text-2xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent mb-2">
+STELLAR PULSE
+</h3> -->
+<p class="text-gray-500 text-sm">Non-profit electronic music collective</p>
+</div>
+</div>
+<div class="flex space-x-6">
+<a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary/20 transition-colors">
+<i class="ri-instagram-line text-primary"></i>
+</a>
+<a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-secondary/20 transition-colors">
+<i class="ri-telegram-line text-secondary"></i>
+</a>
+<a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-yellow-400/20 transition-colors">
+<i class="ri-soundcloud-line text-yellow-400"></i>
+</a>
+</div>
+</div>
+<div class="section-divider my-8"></div>
+<div class="text-center text-gray-500 text-sm">
+<p class="mb-2">© 2025 Stellar Pulse Collective. All rights reserved. Designed By @devmafuzur</p>
+<div class="flex flex-wrap justify-center gap-6">
+<a href="#" class="hover:text-primary transition-colors">Privacy Policy</a>
+<a href="#" class="hover:text-primary transition-colors">Terms of Service</a>
+<a href="#" class="hover:text-primary transition-colors">Impressum</a>
+<a href="#" class="hover:text-primary transition-colors">Contact</a>
+</div>
+<p class="mt-4 text-xs">
+Stellar Pulse is a registered non-profit organization in Switzerland (CHE-123.456.789).
+Events are organized in compliance with Swiss entertainment regulations.
+</p>
+</div>
+</div>
+</footer>
+</div>
+<script id="mobile-menu">
+document.addEventListener('DOMContentLoaded', function() {
+const menuButton = document.querySelector('header button');
+const nav = document.querySelector('header nav');
+
+menuButton.addEventListener('click', () => {
+if (nav.classList.contains('hidden')) {
+nav.classList.remove('hidden');
+nav.classList.add('flex', 'flex-col', 'absolute', 'top-20', 'left-0', 'right-0', 'bg-black/80', 'backdrop-blur-md', 'p-6', 'gap-6', 'border-b', 'border-gray-800');
+} else {
+nav.classList.add('hidden');
+nav.classList.remove('flex', 'flex-col', 'absolute', 'top-20', 'left-0', 'right-0', 'bg-black/80', 'backdrop-blur-md', 'p-6', 'gap-6', 'border-b', 'border-gray-800');
+}
+});
+});
+</script>
+
+<script id="stellar-animations">
+document.addEventListener('DOMContentLoaded', function() {
+const stars = document.querySelector('.stars');
+const hero = document.querySelector('section');
+function createConstellation() {
+for (let i = 0; i < 20; i++) {
+const star = document.createElement('div');
+star.className = 'constellation';
+star.style.left = Math.random() * 100 + '%';
+star.style.top = Math.random() * 100 + '%';
+star.style.animationDelay = Math.random() * 3 + 's';
+hero.appendChild(star);
+}
+}
+createConstellation();
+let mouseX = 0, mouseY = 0;
+document.addEventListener('mousemove', (e) => {
+mouseX = e.clientX / window.innerWidth;
+mouseY = e.clientY / window.innerHeight;
+const floatingElements = document.querySelectorAll('.floating-element');
+floatingElements.forEach((el, index) => {
+const speed = (index + 1) * 0.02;
+el.style.transform = `translate(${mouseX * speed * 50}px, ${mouseY * speed * 50}px)`;
+});
+});
+});
+</script>
+<script id="smooth-scroll">
+document.addEventListener('DOMContentLoaded', function() {
+const buttons = document.querySelectorAll('button');
+buttons.forEach(button => {
+button.addEventListener('click', function(e) {
+if (this.textContent.includes('TICKETS') || this.textContent.includes('SECURE')) {
+e.preventDefault();
+const ripple = document.createElement('div');
+ripple.style.cssText = `
+position: absolute;
+border-radius: 50%;
+background: rgba(255, 255, 255, 0.3);
+transform: scale(0);
+animation: ripple 0.6s linear;
+pointer-events: none;
+`;
+const rect = this.getBoundingClientRect();
+const size = Math.max(rect.width, rect.height);
+ripple.style.width = ripple.style.height = size + 'px';
+ripple.style.left = (e.clientX - rect.left - size / 2) + 'px';
+ripple.style.top = (e.clientY - rect.top - size / 2) + 'px';
+this.appendChild(ripple);
+setTimeout(() => ripple.remove(), 600);
+setTimeout(() => {
+alert('Redirecting to ticket platform...');
+}, 300);
+}
+});
+});
+const style = document.createElement('style');
+style.textContent = `
+@keyframes ripple {
+to { transform: scale(4); opacity: 0; }
+}
+`;
+document.head.appendChild(style);
+});
+</script>
+<script id="parallax-effects">
+document.addEventListener('DOMContentLoaded', function() {
+window.addEventListener('scroll', () => {
+const scrolled = window.pageYOffset;
+const parallaxElements = document.querySelectorAll('.nebula-glow');
+parallaxElements.forEach((el, index) => {
+const speed = 0.5 + (index * 0.2);
+el.style.transform = `translateY(${scrolled * speed}px)`;
+});
+const pulseWaves = document.querySelectorAll('.pulse-wave');
+pulseWaves.forEach((wave, index) => {
+wave.style.transform = `translateX(${-100 + (scrolled * 0.1)}%)`;
+});
+});
+});
+</script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'N-Hn0F4eXxxDDAoG2sjnhA';
+    window.host = 'readdy.ai';
+</script>
+</body>
+</html>
